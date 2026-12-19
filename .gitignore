@@ -1,0 +1,35 @@
+# Virtual environments & Python version managers
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.python-version
+
+# Byte-compiled files & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data & model artifacts (remove *.joblib rule if committing a small bundle directly)
+data/
+*.parquet
+*.csv
+artifacts/*.joblib
+!artifacts/.gitkeep
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit & OS/editor clutter
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
