@@ -15,12 +15,11 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Data & model artifacts (remove *.joblib rule if committing a small bundle directly)
+# Data & model artifacts (keep exoplanet_bundle.joblib since it is under 50 MB)
 data/
 *.parquet
 *.csv
-artifacts/*.joblib
-!artifacts/.gitkeep
+!artifacts/exoplanet_bundle.joblib
 
 # Jupyter / Colab
 .ipynb_checkpoints/
